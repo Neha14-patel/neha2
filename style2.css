@@ -1,0 +1,25 @@
+body {
+	margin: 0;
+	padding: 0;
+	color: white;
+	background: black;
+}
+
+
+#xyz h1{
+	text-align:center;
+	position:relative;
+} 
+#xyz h1:before, #xyz h1:after{
+	position:absolute;
+	width:10%;
+	height:1px;
+	background:yellow;
+	content:"";
+}
+#xyz h1:before{
+	left:0;
+}
+#xyz h1:after{
+	right:0;
+}  

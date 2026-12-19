@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: black;
+}
+
+/* #leftarea {
+    float: left;
+} */
+
+.leftarea p {
+    color: white;
+    font-size: 17px;
+    padding: 0px 0 0 40px;
+    /* margin: 0 auto; */
+}
+
+.rightarea {
+    /* width:100%; */
+    /* float: right; */
+    color: white;
+    /* padding: 20px 45px; */
+    /* margin: 0 auto; */
+
+}
+
+.hello h5 {
+    /* float:left; */
+    color: white;
+    font-size: 17px;
+    /* padding:9px 0 0 0; */
+
+}
+
+.hello p {
+    /* padding:1px; */
+    /* float:left; */
+    color: #808080;
+}
+
+/* .hlort{
+    float:right;
+} */
+.hlort img {
+    padding: 0 50px 0 0 !important;
+}
+
+.artist-top {
+    display: flex;
+    color: white;
+}
+
+.artist-list {
+    display: flex;
+    color: white;
+}
+
+.music-top {
+    display: flex;
+    color: white;
+}
+
+.music-list {
+    display: flex;
+    color: white;
+}
+
+.music img {
+    transform: rotate(10deg);
+}
+
+.sec-music-head {
+    display: flex;
+    color: white;
+}
+
+.sec-music-list h6 {
+    display: flex;
+    color: white;
+}
+
+.sec-music-list p {
+    color: #808080;
+
+}
+
+.sec-music img {
+    transform: rotate(10deg);
+}

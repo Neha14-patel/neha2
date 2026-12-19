@@ -1,11 +1,8 @@
 body {
 	margin: 0;
 	padding: 0;
-
 	color: white;
 	background: black;
-
-
 }
 
 .sidebar {
@@ -16,14 +13,12 @@ body {
 	position: fixed;
 	left: 0;
 	z-index: 2000;
-
 }
 
 .sidebar .logo img {
 	width: 90px;
 	margin-bottom: 30px;
 	padding: 50px 0 0 0;
-
 }
 
 .menu {
@@ -32,8 +27,6 @@ body {
 	background: #0f1014;
 	position: fixed;
 	z-index: -1000;
-
-
 }
 
 .menu li {
@@ -44,24 +37,17 @@ body {
 	display: flex;
 	gap: 15px;
 	opacity: 0.7;
-
-
 }
 
 .menu li:hover .icon-name {
 	opacity: 1;
 	display: block;
 	position: absolute;
-
-
 }
 
 .menu li i {
 	width: 29px;
 	font-size: 18px;
-
-
-
 }
 
 .icon-name {
@@ -358,9 +344,6 @@ body {
 	overflow: visible;
 	padding: 60px 0;
 }
-
-
-
 .slick-next {
 	right: 0;
 	height: 100%;
