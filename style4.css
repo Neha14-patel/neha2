@@ -1,26 +1,19 @@
 body {
     margin: 0;
     padding: 0;
-    background: black;
+    background: #000000;
 }
-
-/* #leftarea {
-    float: left;
-} */
 
 .leftarea p {
     color: white;
     font-size: 17px;
-    padding: 0px 0 0 40px;
+    padding: 10px 0 0 40px;
     /* margin: 0 auto; */
 }
 
 .rightarea {
-    /* width:100%; */
-    /* float: right; */
     color: white;
-    /* padding: 20px 45px; */
-    /* margin: 0 auto; */
+    float:right;
 
 }
 
@@ -33,14 +26,9 @@ body {
 }
 
 .hello p {
-    /* padding:1px; */
-    /* float:left; */
     color: #808080;
 }
 
-/* .hlort{
-    float:right;
-} */
 .hlort img {
     padding: 0 50px 0 0 !important;
 }
@@ -86,4 +74,27 @@ body {
 
 .sec-music img {
     transform: rotate(10deg);
+}
+.sixtharea{
+    color:#232323;
+}
+.yang-i img {
+    transform: rotate(10deg);
+    width:60px;
+}
+.yang{
+    padding:0;
+    margin:0;
+}
+
+.yang h6 {
+    color: white;
+    font-size: 14px;
+}
+.yang p {
+    color: #808080;
+    font-size: 14px;
+}
+.seventharea{
+    color:#474747;
 }
