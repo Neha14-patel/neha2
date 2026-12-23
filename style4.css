@@ -4,24 +4,42 @@ body {
     background: #000000;
 }
 
-.leftarea p {
-    color: white;
-    font-size: 17px;
-    padding: 10px 0 0 40px;
+.upperarea {
+    display: flex;
+    justify-content: space-between;
+}
+
+.leftarea {
+    padding: 10px 0 0 25px;
     /* margin: 0 auto; */
 }
 
-.rightarea {
+.leftarea p {
     color: white;
-    float:right;
+    font-size: 17px;
 
 }
 
+.rightarea {
+    text-align: right;
+    padding: 15px 40px 0 2px;
+
+}
+
+.rightarea i {
+    color: white;
+}
+
+.secondline .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
 .hello h5 {
-    /* float:left; */
     color: white;
     font-size: 17px;
-    /* padding:9px 0 0 0; */
+    margin-bottom: 0;
 
 }
 
@@ -29,18 +47,44 @@ body {
     color: #808080;
 }
 
+.hlort {
+    text-align: right;
+    padding: 0 20px 0 0;
+}
+
 .hlort img {
-    padding: 0 50px 0 0 !important;
+    width: 35px;
+    height: 35px;
 }
 
 .artist-top {
     display: flex;
-    color: white;
+
 }
+
+.artist-rt h3 {
+    color: white;
+    font-size: 20px;
+    padding: 3px 0 0 0;
+
+}
+
+.artist-lt {
+    color: white;
+    text-align: right;
+    padding: 0 25px 2px 0;
+    font-size: 30px
+}
+
 
 .artist-list {
     display: flex;
     color: white;
+}
+
+.artist {
+    font-size: 12px;
+    color: #FFFFFF
 }
 
 .music-top {
@@ -50,11 +94,16 @@ body {
 
 .music-list {
     display: flex;
-    color: white;
 }
 
 .music img {
     transform: rotate(10deg);
+}
+
+.music p {
+    font-size: 13px;
+    color: white;
+
 }
 
 .sec-music-head {
@@ -65,36 +114,56 @@ body {
 .sec-music-list h6 {
     display: flex;
     color: white;
+    font-size: 13px;
 }
 
 .sec-music-list p {
     color: #808080;
+    font-size: 11px;
 
 }
 
 .sec-music img {
     transform: rotate(10deg);
 }
-.sixtharea{
-    color:#232323;
+
+.sixtharea .row {
+    background-color: #282828;
+    display: flex;
+    align-items: center;
 }
+
 .yang-i img {
     transform: rotate(10deg);
-    width:60px;
+    width: 50px;
+    height: 50px;
+    padding: 2px 0 2px 0;
 }
-.yang{
-    padding:0;
-    margin:0;
+
+.yang {
+    text-align: left;
+    /* padding: 2px 0 0 30px; */
 }
 
 .yang h6 {
     color: white;
     font-size: 14px;
+    padding: 15px 0 0 25px;
+    margin-bottom: 4px;
 }
+
 .yang p {
     color: #808080;
-    font-size: 14px;
+    font-size: 12px;
+    padding: 0 0 0 25px;
+    margin-top: 0;
+
 }
-.seventharea{
-    color:#474747;
+.icon-1{
+    color:white;
+    font-size: 24px;;
+}
+
+.seventharea {
+    color: #474747;
 }
