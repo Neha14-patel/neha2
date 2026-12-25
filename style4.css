@@ -7,13 +7,13 @@ body {
     display: flex;
 }
 
-.mobile-app {
+/* .mobile-app {
     width: 412px;
     max-width: 100%;
     overflow-x: hidden;
-}
+} */
 
-.mobile-app .container {
+/* .mobile-app .container { 
     padding-left: 2px;
     padding-right: 2px;
     max-width: 100%;
@@ -22,7 +22,7 @@ body {
     padding-left: 2px;
     padding-right: 2px;
     width: 100%;
-}
+}  */
 
 .upperarea {
     display: flex;
@@ -41,7 +41,7 @@ body {
 
 .rightarea {
     text-align: right;
-    padding: 15px 10px 0 2px;
+    padding: 10px 10px 0 2px;
 
 }
 
@@ -64,11 +64,13 @@ body {
 
 .hello p {
     color: #808080;
+    font-size: 14px;
+
 }
 
 .hlort {
     text-align: right;
-    padding: 0 20px 0 0;
+    padding: 0 20px 7px 0;
 }
 
 .hlort img {
