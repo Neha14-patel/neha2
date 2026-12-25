@@ -1,7 +1,9 @@
-body {
+html, body {
     margin: 0;
     padding: 0;
     background: #000000;
+    overflow-x: hidden;
+    width:100%;
 }
 
 .upperarea {
@@ -11,7 +13,6 @@ body {
 
 .leftarea {
     padding: 10px 0 0 25px;
-    /* margin: 0 auto; */
 }
 
 .leftarea p {
@@ -22,7 +23,7 @@ body {
 
 .rightarea {
     text-align: right;
-    padding: 15px 40px 0 2px;
+    padding: 15px 10px 0 2px;
 
 }
 
@@ -80,6 +81,8 @@ body {
 .artist-list {
     display: flex;
     color: white;
+    overflow-x: auto;
+    scrollbar-width:none ;
 }
 
 .artist {
@@ -94,6 +97,8 @@ body {
 
 .music-list {
     display: flex;
+    overflow-x: auto;
+    scrollbar-width:none ;
 }
 
 .music img {
@@ -106,9 +111,12 @@ body {
 
 }
 
-.sec-music-head {
+.sec-music-head .sec-music-list {
     display: flex;
     color: white;
+    overflow-x: auto;
+    scrollbar-width:none ;
+
 }
 
 .sec-music-list h6 {
@@ -159,11 +167,23 @@ body {
     margin-top: 0;
 
 }
-.icon-1{
-    color:white;
-    font-size: 24px;;
+
+.icon-1 {
+    color: white;
+    font-size: 24px;
+    ;
 }
 
 .seventharea {
-    color: #474747;
+    background-color: #474747;
+}
+
+.icon-2 {
+    color: white;
+    font-size: 12px;
+    ;
+}
+
+.icon-2 i {
+    padding: 5px 0 0 14px;
 }
