@@ -208,12 +208,23 @@ body {
     padding: 5px 0 0 14px;
 }
 
-.frame {}
+.frame {
+    position: relative;
+    height: 360px;
+    overflow: hidden;
+}
 
+/* .frame-wala-container{
+    padding-left:0;
+    padding-right:0;
+} */
 .frame img {
-    transform: rotate(-10deg) scale(1.2,1.2);
+    transform: rotate(-10deg) scale(1.2, 1.2);
     width: 100%;
     position: absolute;
+    height: 360px;
+    top: 0;
+    left: 0;
 
 }
 
@@ -238,6 +249,54 @@ body {
 
 .rightt i {
     color: white;
+}
+
+.middle {
+    display: flex;
+    margin-top: 15px;
+}
+
+.likess {
+    color: #808080;
+}
+
+.times {
+    color: #808080;
+}
+
+.feature {
+    color: white;
+    margin-top: 10px;
+
+}
+
+.list {
+    display: flex;
+}
+
+.list img {
+    transform: rotate(-10deg);
+    width: 55px;
+    height: 55px;
+}
+
+.list-name h6 {
+    color: white;
+    font-size: 15px;
+    padding: 1px 0;
+}
+
+.list-name p {
+    color: white;
+    font-size: 13px;
+    color: #808080;
+
+}
+
+.list-icon h3 {
+    color: white;
+    font-size: 17px;
+
 }
 
 /* *{
