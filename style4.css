@@ -1,9 +1,27 @@
-html, body {
+html,
+body {
     margin: 0;
     padding: 0;
     background: #000000;
     overflow-x: hidden;
-    width:100%;
+    display: flex;
+}
+
+.mobile-app {
+    width: 412px;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.mobile-app .container {
+    padding-left: 2px;
+    padding-right: 2px;
+    max-width: 100%;
+}
+.mobile-app .row {
+    padding-left: 2px;
+    padding-right: 2px;
+    width: 100%;
 }
 
 .upperarea {
@@ -82,7 +100,7 @@ html, body {
     display: flex;
     color: white;
     overflow-x: auto;
-    scrollbar-width:none ;
+    scrollbar-width: none;
 }
 
 .artist {
@@ -98,7 +116,7 @@ html, body {
 .music-list {
     display: flex;
     overflow-x: auto;
-    scrollbar-width:none ;
+    scrollbar-width: none;
 }
 
 .music img {
@@ -115,7 +133,7 @@ html, body {
     display: flex;
     color: white;
     overflow-x: auto;
-    scrollbar-width:none ;
+    scrollbar-width: none;
 
 }
 
@@ -187,3 +205,7 @@ html, body {
 .icon-2 i {
     padding: 5px 0 0 14px;
 }
+
+/* *{
+    outline:1px solid red !important;
+} */
