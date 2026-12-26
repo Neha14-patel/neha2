@@ -96,31 +96,25 @@ body {
     padding: 0 25px 2px 0;
     font-size: 30px
 }
-
-
 .artist-list {
     display: flex;
     color: white;
     overflow-x: auto;
     scrollbar-width: none;
 }
-
 .artist {
     font-size: 12px;
     color: #FFFFFF
 }
-
 .music-top {
     display: flex;
     color: white;
 }
-
 .music-list {
     display: flex;
     overflow-x: auto;
     scrollbar-width: none;
 }
-
 .music img {
     transform: rotate(10deg);
 }
@@ -167,19 +161,16 @@ body {
     height: 50px;
     padding: 2px 0 2px 0;
 }
-
 .yang {
     text-align: left;
     /* padding: 2px 0 0 30px; */
 }
-
 .yang h6 {
     color: white;
     font-size: 14px;
     padding: 15px 0 0 25px;
     margin-bottom: 4px;
 }
-
 .yang p {
     color: #808080;
     font-size: 12px;
@@ -191,7 +182,7 @@ body {
 .icon-1 {
     color: white;
     font-size: 24px;
-    ;
+    
 }
 
 .seventharea {
@@ -298,6 +289,10 @@ body {
     font-size: 17px;
 
 }
+.icon-3 {
+    color: black;
+}
+
 
 /* *{
     outline:1px solid red !important;
