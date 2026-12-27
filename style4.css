@@ -1,3 +1,6 @@
+/* .mobile-app{
+    overflow:hidden;
+} */
 html,
 body {
     margin: 0;
@@ -192,56 +195,67 @@ body {
 .icon-2 {
     color: white;
     font-size: 12px;
-    ;
+    
 }
-
 .icon-2 i {
     padding: 5px 0 0 14px;
 }
-
 .frame {
     position: relative;
     height: 360px;
     overflow: hidden;
+    z-index:1;
 }
-
-/* .frame-wala-container{
-    padding-left:0;
-    padding-right:0;
-} */
-.frame img {
+.frame img{
     transform: rotate(-10deg) scale(1.2, 1.2);
     width: 100%;
     position: absolute;
     height: 360px;
     top: 0;
     left: 0;
-
 }
-
 .heading {
     display: flex;
     position: relative;
 }
-
 .leftt {
     padding: 10px 0 0 25px;
 }
-
 .leftt p {
     color: white;
     font-size: 17px;
 }
-
 .rightt {
     text-align: right;
     padding: 10px 10px 0 2px;
 }
-
 .rightt i {
     color: white;
 }
-
+.play-btn{
+    color:black;
+    background: #1ed760;
+    width: 60px;
+    height:60px;
+    border:none;
+    border-radius: 50%;
+    font-size:22px;
+    margin-right:35px;
+    margin-top: -30px; 
+    margin-left:auto;
+    z-index: 999;
+    display: flex;
+    align-items:center;
+    justify-content:center;
+}
+.tri{
+    width:0;
+    height:0;
+    border-left:18px solid black;
+    border-top: 11px solid transparent;
+    border-bottom: 11px solid transparent;
+    margin-left:3px;
+}
 .middle {
     display: flex;
     margin-top: 15px;
@@ -286,12 +300,18 @@ body {
 
 .list-icon h3 {
     color: white;
-    font-size: 17px;
+    font-size: 37px;
 
 }
 .icon-3 {
     color: black;
 }
+.icon-11 {
+    color: white;
+    font-size: 24px;
+    color: #808080;
+}
+
 
 
 /* *{
